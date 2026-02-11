@@ -7,7 +7,7 @@
 
 - 📫 How to reach me **mohitpatel3547@gmail.com**
 
-- 📄 Know about my experiences
+- 📄 Know about my experiences: 
 As the Co-Secretary of the Finance Wing in the Student Council, I have developed strong leadership, budgeting, and event management skills while collaborating with faculty and peers to ensure smooth financial operations for university activities. Additionally, serving as the Class Representative for two consecutive years has strengthened my communication, organization, and problem-solving abilities by effectively bridging the gap between students and faculty to maintain academic and administrative coordination.
 
 
